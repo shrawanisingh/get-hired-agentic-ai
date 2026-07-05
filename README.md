@@ -1,43 +1,10 @@
-# Get Hired AI
+# Get Hired: Agentic Ai Handbook
 
-## The Agent Engineering Handbook
+An open-source handbook for mastering Agent Engineering, building production-ready AI systems, and preparing for AI interviews.
 
-**Master Agent Engineering. Build Production-Ready AI Systems. Prepare for AI Interviews.**
+This repository brings together the concepts, architectures, frameworks, production practices, and interview topics required to become an AI Engineer.
 
-The **Agent Engineering Handbook** is an open-source learning resource designed for engineers who want to understand, build, and deploy modern AI agents while preparing for technical interviews.
-
-Instead of searching across blogs, GitHub repositories, research papers, documentation, and videos, this handbook brings everything together in one structured and practical resource.
-
-The content is designed to help you move from learning concepts to building production-ready systems with a strong emphasis on interview preparation and real-world engineering.
-
----
-
-## Why This Handbook?
-
-The Agentic AI ecosystem is evolving rapidly.
-
-Information is scattered across multiple sources, making it difficult to know:
-
-* What to study
-* In what order to study
-* What interviewers actually ask
-* How concepts are implemented in production
-
-This handbook solves that problem by organizing the most important topics into a structured learning path.
-
----
-
-## Who Is This For?
-
-This handbook is intended for:
-
-* Software Engineers
-* AI Engineers
-* Machine Learning Engineers
-* Data Scientists
-* Students entering Generative AI
-* Engineers preparing for AI interviews
-* Developers building production AI agents
+Instead of learning from scattered blogs, videos, documentation, and research papers, this handbook provides a structured learning path from fundamentals to production-ready AI systems.
 
 ---
 
@@ -46,34 +13,45 @@ This handbook is intended for:
 ### Foundations
 
 * AI Fundamentals
+* Machine Learning vs Deep Learning vs Generative AI
 * Large Language Models (LLMs)
 * Transformers
 * Tokens
+* Context Windows
 * Prompt Engineering
+
+### Embeddings & Retrieval
+
 * Embeddings
-
-### Retrieval-Augmented Generation (RAG)
-
-* RAG Fundamentals
-* Chunking Strategies
 * Embedding Models
+* Similarity Search
 * Vector Databases
+* Indexing Algorithms (HNSW, IVF, PQ)
+* Similarity Metrics
+* Chunking
+* Retrieval
 * Hybrid Search
 * Re-ranking
 * Metadata Filtering
 * Query Rewriting
+
+### Retrieval-Augmented Generation (RAG)
+
+* RAG Architecture
+* Retrieval Pipelines
+* Context Engineering
+* Evaluation
 * Production RAG
 
 ### Agent Engineering
 
 * AI Agents
 * Planning
-* Reflection
-* Memory
 * Tool Calling
-* Multi-Agent Systems
+* Memory
+* Reflection
 * Human-in-the-Loop
-* Agent Architectures
+* Multi-Agent Systems
 
 ### Frameworks
 
@@ -83,53 +61,47 @@ This handbook is intended for:
 * OpenAI Agents SDK
 * Model Context Protocol (MCP)
 
-### Production Engineering
+### Production AI
 
 * Guardrails
 * Evaluation
 * Observability
 * Deployment
 * Monitoring
-* Security
 * Scaling
+* Security
 * Cost Optimization
 
 ### System Design
 
 * AI System Design
-* RAG Architecture
-* Agent Architecture
-* Enterprise AI Systems
-* Multi-Agent Architectures
+* RAG System Design
+* Agent System Design
+* Enterprise AI Architecture
 
 ### Interview Preparation
 
-* Frequently Asked Questions
-* Company-style Interview Questions
-* Production Scenarios
-* System Design Questions
-* Follow-up Questions
-* Common Mistakes
+* Frequently Asked Interview Questions
+* Scenario-Based Questions
+* System Design Interviews
+* Production Engineering Questions
+* Company-Level Interview Preparation
 
 ---
 
-## What Makes This Handbook Different?
+## Learning Path
 
-Every topic follows the same structure.
-
-* What is it?
-* Why does it exist?
-* How does it work internally?
-* When should you use it?
-* When should you avoid it?
-* Production considerations
-* Architecture diagrams
-* Code examples
-* Interview questions
-* Common mistakes
-* References
-
-The goal is not only to help you understand concepts but also to explain how they are used in real-world production systems.
+* [01 Fundamentals](docs/01-fundamentals/)
+* [02 Embeddings & Retrieval](docs/02-embeddings-and-retrieval/)
+* [03 Retrieval-Augmented Generation (RAG)](docs/03-rag/)
+* [04 Agent Engineering](docs/04-agent-engineering/)
+* [05 Frameworks](docs/05-frameworks/)
+* [06 Production AI](docs/06-production/)
+* [07 System Design](docs/07-system-design/)
+* [08 Interview Preparation](docs/08-interview-preparation/)
+* [09 Projects](docs/09-projects/)
+* [10 Cheatsheets](docs/10-cheatsheets/)
+* [11 Research Papers](docs/11-research-papers/)
 
 ---
 
@@ -137,47 +109,71 @@ The goal is not only to help you understand concepts but also to explain how the
 
 ```text
 docs/
-interview/
+    Learning material
+
 examples/
-projects/
+    Practical code examples
+
 diagrams/
-cheatsheets/
+    Architecture diagrams
+
 assets/
-scripts/
+    Images and supporting resources
+
+templates/
+    Documentation templates
 ```
 
 ---
 
-## Learning Path
+## Current Progress
 
-The recommended order is:
-
-1. AI Fundamentals
-2. Large Language Models
-3. Prompt Engineering
-4. Embeddings
-5. Vector Databases
-6. Retrieval-Augmented Generation
-7. Agent Engineering
-8. Agent Frameworks
-9. Guardrails & Evaluation
-10. Production Deployment
-11. System Design
-12. Interview Preparation
+| Module                               | Status        |
+| ------------------------------------ | ------------- |
+| Fundamentals                         | ✅ In Progress |
+| Embeddings & Retrieval               | ✅ In Progress |
+| Retrieval-Augmented Generation (RAG) | ⏳ Planned     |
+| Agent Engineering                    | ⏳ Planned     |
+| Frameworks                           | ⏳ Planned     |
+| Production AI                        | ⏳ Planned     |
+| System Design                        | ⏳ Planned     |
+| Interview Preparation                | ⏳ Planned     |
+| Projects                             | ⏳ Planned     |
+| Cheatsheets                          | ⏳ Planned     |
 
 ---
 
-## Long-Term Vision
+## Who Is This Handbook For?
 
-The long-term objective is to build one of the most comprehensive open-source resources for Agent Engineering by combining:
+This handbook is designed for:
 
-* Structured documentation
-* Production-ready examples
-* System design references
-* Architecture diagrams
-* Interview preparation
-* End-to-end projects
-* Community contributions
+* AI Engineers
+* Machine Learning Engineers
+* Software Engineers
+* Data Scientists
+* Students learning Generative AI
+* Engineers preparing for AI interviews
+* Developers building production AI systems
+
+---
+
+## What Makes This Handbook Different?
+
+Every chapter focuses on both interview preparation and production engineering.
+
+Each topic covers:
+
+* Concept
+* Why it matters
+* How it works
+* Real-world examples
+* Production perspective
+* Best practices
+* Common mistakes
+* Interview questions
+* Summary
+
+The objective is not only to explain concepts but also to help engineers apply them in real-world AI systems.
 
 ---
 
@@ -185,10 +181,29 @@ The long-term objective is to build one of the most comprehensive open-source re
 
 Contributions are welcome.
 
-If you find an error, have a suggestion, or would like to add new content, please open an issue or submit a pull request after reviewing the contribution guidelines.
+If you find an error, have suggestions for improvement, or would like to add new content, please open an issue or submit a pull request.
+
+---
+
+## Roadmap
+
+Current focus:
+
+* Complete Version 1 of the handbook.
+* Cover all major Agent Engineering topics.
+* Add production-ready examples.
+* Expand interview preparation content.
+* Add architecture diagrams.
+* Build end-to-end AI projects.
 
 ---
 
 ## License
 
-This project will be released under the MIT License.
+This project is licensed under the MIT License.
+
+---
+
+## Acknowledgements
+
+This handbook is built by learning from official documentation, research papers, open-source projects, engineering blogs, and practical industry experience. All explanations are written in original language with the goal of making Agent Engineering easier to understand and apply.
